@@ -1,0 +1,5 @@
+mock-backend.js
+node_modules/
+.next/
+out/
+build/
