@@ -224,3 +224,7 @@ MIT
 ## Support
 
 For issues and questions, please open an issue on GitHub.
+
+## Author
+
+**Md Taibur Rahaman** — [GitHub](https://github.com/Taibur-Rahaman)
